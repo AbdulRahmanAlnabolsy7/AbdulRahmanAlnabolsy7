@@ -1,16 +1,16 @@
-## Hi there 👋
+# AbdulRahman Mohamed
 
-<!--
-**AbdulRahmanAlnabolsy7/AbdulRahmanAlnabolsy7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Backend-focused full-stack developer**
 
-Here are some ideas to get you started:
+I build APIs and web apps with Node.js and TypeScript. My focus is data modeling, predictable application behavior, and practical computer vision.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+| Project | What to explore |
+| --- | --- |
+| [Luma](https://github.com/AbdulRahmanAlnabolsy7/online-course-platform) | Express and MongoDB API for course enrollment, access roles, and saved learning progress. |
+| [Framehouse](https://github.com/AbdulRahmanAlnabolsy7/framehouse) | TypeScript and SQLite storefront with transactional stock updates and order tracking. |
+| [Print Vision QA](https://github.com/AbdulRahmanAlnabolsy7/print-vision-qa) | Python tool that checks artwork resolution, aspect ratio, and likely soft edges before printing. |
+| [Shortlist](https://github.com/AbdulRahmanAlnabolsy7/shortlist) | Product comparison demo that links each takeaway to the sample reviews behind it. |
+
+**Tools:** Node.js · TypeScript · Express · React · PostgreSQL · MongoDB · SQLite · Python
